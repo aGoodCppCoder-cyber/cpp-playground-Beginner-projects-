@@ -1,10 +1,11 @@
-#include <iostream> //TODO: Add virtual casino wallet system //and betting system
+#include <iostream> //TODO: fix bugs
 #include <string>
 #include <cstdlib>
 #include<cmath>
 #include<ctime>
 #include "Rock-paper-scissors.h"
 #include "Menu-Casino-Sim.h"
+#include "Random-Number.h"
 bool livesLeft(int& lives, std::string& word, int& VirtualMoney) {
 	if (lives == 3) {
 		std::cout << "You have 3 lives left" << "\n";
@@ -27,7 +28,7 @@ bool livesLeft(int& lives, std::string& word, int& VirtualMoney) {
 		}
 	}
 	return true;
-
+	
 }
 void WordGuessingGame(int& VirtualMoney) {
 	//srand(static_cast<unsigned int>(time(NULL)));
@@ -324,10 +325,16 @@ int main() {
 				RockPaperScissors(VirtualMoney);
 				AskContinueOrExit(ContinueOrExit);
 			}
+			else if (choice == "random number guessing game") {
+				RandomNumberGenerator(VirtualMoney);
+				AskContinueOrExit(ContinueOrExit);
+			}
 			else {
 				std::cout << "Invalid choice. Please choose either 'coin flip' or 'jackpot' or 'dice challenge' or 'word guessing game' or 'rock paper scissors'." << "\n";
 				AskContinueOrExit(ContinueOrExit);
+
 			}
+			
 		}
 	}
 	return 0;//Use Control+shift+A to create a new file

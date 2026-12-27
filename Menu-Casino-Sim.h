@@ -20,6 +20,7 @@ void starterScreenCASINO() {
 	std::cout << "3. word guessing game" << "\n";
 	std::cout << "4. rock paper scissors" << "\n";
 	std::cout << "5. jackpot" << "\n";
+	std::cout << "6. random number guessing game" << "\n";
 	
 
 }

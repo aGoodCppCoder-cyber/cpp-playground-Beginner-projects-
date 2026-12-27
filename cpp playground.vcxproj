@@ -159,6 +159,7 @@
   <ItemGroup>
     <ClInclude Include="Menu-Casino-Sim.h" />
     <ClInclude Include="Menu-calculator.h" />
+    <ClInclude Include="Random-Number.h" />
     <ClInclude Include="Rock-paper-scissors.h" />
     <ClInclude Include="Welcome-to-quiz.h" />
   </ItemGroup>

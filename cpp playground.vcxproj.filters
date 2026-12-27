@@ -47,5 +47,8 @@
     <ClInclude Include="Menu-Casino-Sim.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Random-Number.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
