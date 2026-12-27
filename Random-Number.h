@@ -6,7 +6,7 @@ void RandomNumberGenerator(int& VirtualMoney) {
 
 	while (true) {
 		int UserGuess;
-		int NumberOfGuesses;
+		int NumberOfGuesses=0;
 		std::cout << "Guess a number between 1 and 100: ";
 		std::cin >> UserGuess;
 		
