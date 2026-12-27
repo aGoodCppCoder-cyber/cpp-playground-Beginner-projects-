@@ -20,6 +20,9 @@ void RockPaperScissors(int &VirtualMoney) {
 		std::cout << "You win! " << PlayerChoice << " beats " << ComputerChoice << ".\n";
 		VirtualMoney += 100; // Player wins $100 for winning the game
 	}
+	else if (PlayerChoice != "rock" && PlayerChoice != "paper" && PlayerChoice != "scissors") {
+		std::cout << "Invalid choice! Please choose rock, paper, or scissors.\n";
+	}
 	else {
 		std::cout << "You lose! " << ComputerChoice << " beats " << PlayerChoice << ".\n";
 		VirtualMoney -= 50; // Player loses $50 for losing the game
