@@ -3,10 +3,10 @@
 #include <cstdlib>
 void RandomNumberGenerator(int& VirtualMoney) {
 	int RandomNumber = rand() % 100 + 1; // Generates a random number between 1 and 100
-
+	int  NumberOfGuesses = 0;
 	while (true) {
 		int UserGuess;
-		int NumberOfGuesses=0;
+		//int NumberOfGuesses=0;
 		std::cout << "Guess a number between 1 and 100: ";
 		std::cin >> UserGuess;
 		
